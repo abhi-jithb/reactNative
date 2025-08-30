@@ -73,3 +73,26 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Miscellaneous
+.env
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+
+# VSCode settings
+.vscode/
+
+
+# More Metro/Expo
+.expo/
+.expo-shared/
+
+# More logs
+yarn-debug.log*
+npm-debug.log*
+*.log
